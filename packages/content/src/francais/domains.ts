@@ -6,6 +6,7 @@ import { PAIRS, type HomophonePair } from './lib/homophones';
 import { capitalize, indicatorsOf } from './lib/indicateurs';
 import { A_COLORS, A_LESSON_GROUPS, A_NOTION } from './lib/lettre-a';
 import { E_COLORS, E_NOTION } from './lib/lettre-e';
+import { TROUVER_VERBE_NOTION } from './lib/trouver-verbe';
 import { P_LESSON_GROUPS, P_NOTION } from './lib/lettre-p';
 import { ALLER_NOTION } from './lib/premier-groupe';
 import { COMMON_PICK, DETERMINANT_NOTION, NOM_NOTION, PROPER_PICK } from './lib/nom-determinant';
@@ -498,6 +499,25 @@ const LETTRE_E_LESSON: LessonBlock[] = [
   'Devant **m**, **b** et **p**, on écrit **em** : **em**baller, le t**em**ps, **em**porter.',
 ];
 
+// Trouver le verbe conjugué dans une phrase : la forme négative et le changement de temps.
+const TROUVER_VERBE_LESSON: LessonBlock[] = [
+  'Je peux utiliser plusieurs techniques pour **identifier le verbe** dans une phrase.',
+  '**Mettre la phrase à la forme négative.** Le verbe est entre « **ne** » et « **pas** », comme entre des **lunettes** :',
+  { kind: 'example', lines: ['Le chat dort. → Le chat **ne** __dort__ **pas**.'] },
+  'Devant une voyelle, « ne » devient « n’ » : *Léa n’aime pas le chocolat.*',
+  '**Changer le temps de la phrase.** Le verbe est le mot qui **change** :',
+  { kind: 'example', lines: ['Le chat __dort__. → Le chat __dormira__.'] },
+  'Je peux utiliser les indicateurs de temps pour changer le temps de la phrase : **hier**, **demain**, **aujourd’hui**.',
+  {
+    kind: 'example',
+    lines: [
+      'Le chat __dort__ sur le coussin.',
+      '**Hier**, le chat __dormait__ sur le coussin.',
+      '**Demain**, le chat __dormira__ sur le coussin.',
+    ],
+  },
+];
+
 // Le verbe aller au présent (dictée 7 : « la classe va, les enfants vont »).
 const ALLER_LESSON: LessonBlock[] = [
   'Le verbe **aller** finit par -er, mais il ne se conjugue **pas** comme les verbes du 1er groupe :',
@@ -552,6 +572,14 @@ export const notions: Notion[] = [
     grades: ['CE1'],
     competence: 'Distinguer verbes à l’infinitif et verbes conjugués.',
     lesson: CONJ1_LESSON,
+  },
+  {
+    id: TROUVER_VERBE_NOTION,
+    domain: 'francais.conjugaison',
+    title: 'Trouver le verbe : ne… pas et changer le temps',
+    grades: ['CE1'],
+    competence: 'Identifier le verbe conjugué grâce à la forme négative ou au changement de temps.',
+    lesson: TROUVER_VERBE_LESSON,
   },
   {
     id: 'francais.conjugaison.verbe-conjugue-phrase',

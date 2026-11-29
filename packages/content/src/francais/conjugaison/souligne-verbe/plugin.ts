@@ -2,6 +2,7 @@ import { defineLevels, definePlugin } from '@app/core';
 import { MOMENTS, type Moment, type VerbKind } from '../../lib/conjugaison';
 import { RED_PEN } from '../../lib/couleurs';
 import { buildSentence, type SentenceOptions } from '../../lib/phrases';
+import { TROUVER_VERBE_NOTION } from '../../lib/trouver-verbe';
 import { verbsOfKinds } from '../../lib/verbes';
 
 // CONJ 1, exercice 3 : « SOULIGNE le verbe conjugué dans chaque phrase. »
@@ -24,7 +25,7 @@ export default definePlugin<'word-select', Params, Data>('word-select', {
   title: 'Souligne le verbe conjugué',
   description: 'Trouve le verbe conjugué dans la phrase.',
   icon: '✍️',
-  notions: ['francais.conjugaison.verbe-conjugue-phrase'],
+  notions: ['francais.conjugaison.verbe-conjugue-phrase', TROUVER_VERBE_NOTION],
   expectedLevel: 3,
   levels: defineLevels<Params>([
     {
