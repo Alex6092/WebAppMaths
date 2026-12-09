@@ -28,6 +28,7 @@ export const SYNONYMS: readonly WordPair[] = [
     ['grand', 'immense'],
     ['effrayé', 'apeuré'],
     ['mince', 'fin'],
+    ['amusant', 'rigolo'],
   ]),
   ...pairs('nom', [
     ['voiture', 'auto'],
@@ -39,6 +40,7 @@ export const SYNONYMS: readonly WordPair[] = [
     ['cadeau', 'présent'],
     ['peur', 'frayeur'],
     ['maison', 'habitation'],
+    ['docteur', 'médecin'],
   ]),
   ...pairs('verbe', [
     ['commencer', 'débuter'],
@@ -50,8 +52,41 @@ export const SYNONYMS: readonly WordPair[] = [
     ['briller', 'scintiller'],
     ['parler', 'bavarder'],
     ['manger', 'dévorer'],
+    ['marcher', 'avancer'],
+  ]),
+  // Les mots invariables ont aussi des synonymes (fiche « Donner le synonyme d'un mot »).
+  ...pairs('mot', [
+    ['après', 'puis'],
+    ['aussi', 'également'],
+    ['vite', 'rapidement'],
+    ['parfois', 'quelquefois'],
+    ['soudain', 'tout à coup'],
   ]),
 ];
+
+/** Le déterminant d'un nom de la banque des synonymes : « une voiture = une auto ». */
+export const SYNONYM_NOUN_DET: Readonly<Record<string, 'un' | 'une'>> = {
+  voiture: 'une',
+  auto: 'une',
+  vélo: 'un',
+  bicyclette: 'une',
+  bateau: 'un',
+  navire: 'un',
+  ami: 'un',
+  copain: 'un',
+  chemin: 'un',
+  sentier: 'un',
+  bruit: 'un',
+  vacarme: 'un',
+  cadeau: 'un',
+  présent: 'un',
+  peur: 'une',
+  frayeur: 'une',
+  maison: 'une',
+  habitation: 'une',
+  docteur: 'un',
+  médecin: 'un',
+};
 
 export const CONTRARIES: readonly WordPair[] = [
   ...pairs('adjectif', [
