@@ -40,7 +40,8 @@ export function findPlugin(relation: Relation, icon: string) {
   const bank = BANK[relation];
   return definePlugin<'mcq', FindParams, FindData>('mcq', {
     id: `francais.vocabulaire.trouve-${relation === 'synonymes' ? 'synonyme' : 'contraire'}`,
-    version: 1,
+    // Les synonymes ont reçu de nouvelles paires (docteur, marcher, après…).
+    version: relation === 'synonymes' ? 2 : 1,
     title: relation === 'synonymes' ? 'Trouve le synonyme' : 'Trouve le contraire',
     description:
       relation === 'synonymes'
@@ -101,7 +102,7 @@ export function matchPlugin(relation: Relation, icon: string) {
   const bank = BANK[relation];
   return definePlugin<'match', MatchParams, MatchData>('match', {
     id: `francais.vocabulaire.relie-${relation}`,
-    version: 1,
+    version: relation === 'synonymes' ? 2 : 1,
     title: `Relie les ${relation}`,
     description: `Relie chaque mot à son ${relation === 'synonymes' ? 'synonyme' : 'contraire'}.`,
     icon,

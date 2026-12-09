@@ -326,14 +326,29 @@ const ALPHABET_LESSON: LessonBlock[] = [
   { kind: 'example', lines: ['avion – chat – lapin – zèbre', 'balle – bébé – bille – bol'] },
 ];
 
+// D'après la fiche « Vocabulaire : Donner le synonyme d'un mot ».
 const SYNONYMES_LESSON: LessonBlock[] = [
-  'Des **synonymes** sont des mots qui veulent dire **presque la même chose**. Je peux remplacer l’un par l’autre dans une phrase.',
+  'Des **synonymes** sont des mots qui ont **le même sens** ou un **sens proche**. Je peux remplacer l’un par l’autre dans une phrase.',
+  { kind: 'example', lines: ['Maman **mange** un gâteau.', 'Papa **déguste** un gâteau.'] },
+  'Des synonymes ont toujours **la même nature** :',
+  {
+    kind: 'list',
+    items: [
+      'des **noms** : un docteur / un médecin',
+      'des **verbes** : marcher / avancer',
+      'des **adjectifs** : beau / joli',
+      'des **mots invariables** : après / puis',
+    ],
+  },
+  'Dans un texte, j’utilise les synonymes pour **éviter les répétitions**.',
   {
     kind: 'example',
-    lines: [
-      'Léa est **contente**. → Léa est **heureuse**.',
-      'une voiture = une auto ; finir = terminer',
-    ],
+    lines: ['Léa est **contente**. Elle est **heureuse** d’aller à la plage.'],
+  },
+  'Je peux trouver des synonymes dans le **dictionnaire**.',
+  {
+    kind: 'example',
+    lines: ['Paul est un garçon **amusant**.', 'J’ai beaucoup de copains **drôles**.'],
   },
 ];
 
@@ -747,7 +762,7 @@ export const notions: Notion[] = [
     domain: 'francais.vocabulaire',
     title: 'Les synonymes',
     grades: ['CE1'],
-    competence: 'Trouver un mot qui veut dire presque la même chose.',
+    competence: 'Trouver un mot de même sens et de même nature, pour éviter les répétitions.',
     lesson: SYNONYMES_LESSON,
   },
   {
