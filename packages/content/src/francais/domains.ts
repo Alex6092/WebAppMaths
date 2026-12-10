@@ -6,6 +6,7 @@ import { PAIRS, type HomophonePair } from './lib/homophones';
 import { capitalize, indicatorsOf } from './lib/indicateurs';
 import { A_COLORS, A_LESSON_GROUPS, A_NOTION } from './lib/lettre-a';
 import { E_COLORS, E_NOTION } from './lib/lettre-e';
+import { ENTRE_LES_LIGNES_NOTION } from './lib/entre-les-lignes';
 import { ETRE_AVOIR_NOTION, FORMS as ETRE_AVOIR_FORMS } from './lib/etre-avoir';
 import { TROUVER_VERBE_NOTION } from './lib/trouver-verbe';
 import { P_LESSON_GROUPS, P_NOTION } from './lib/lettre-p';
@@ -590,6 +591,27 @@ const ETRE_AVOIR_LESSON: LessonBlock[] = [
   },
 ];
 
+// Fiche de lecture 1A « Apprendre à lire entre les lignes ».
+const ENTRE_LES_LIGNES_LESSON: LessonBlock[] = [
+  'Les **personnages** d’une scène, ce sont ceux qui sont **là**. Attention : on parle parfois de personnes qui ne sont **pas là** !',
+  {
+    kind: 'example',
+    lines: [
+      'Ludovic est à table avec sa maman et son papa : **3 personnages**.',
+      '« Julie et Arthur t’attendent » : Julie et Arthur ne sont **pas** à table.',
+    ],
+  },
+  'Dans un **dialogue**, le **tiret –** montre qu’un personnage parle. Des petits mots disent **qui parle** : *dit sa maman*, *ajoute son papa*, *demande Zoé*. Quand il n’y en a pas, c’est encore **le même personnage** qui parle, ou celui à qui on **répond**.',
+  'Le texte ne dit **pas tout**. Pour **lire entre les lignes**, je cherche des **indices** et je réfléchis : que **pense** le personnage ? quelle est la **vraie raison** ?',
+  {
+    kind: 'example',
+    lines: [
+      'Ludovic dit : « J’ai mal au ventre ! »',
+      'Mais le mardi, il doit relire la leçon **au tableau** → il a **peur** d’aller à l’école.',
+    ],
+  },
+];
+
 // Lire des syllabes et des mots (l'entraînement à la lecture des fiches de dictée).
 const DECODER_LESSON: LessonBlock[] = [
   'Pour lire une syllabe, je regarde **chaque lettre**, de **gauche à droite**, et je les **assemble** :',
@@ -899,5 +921,14 @@ export const notions: Notion[] = [
     grades: ['CP', 'CE1', 'CE2'],
     competence: 'Lire et comprendre un texte.',
     lesson: LECTURE_LESSON,
+  },
+  {
+    id: ENTRE_LES_LIGNES_NOTION,
+    domain: 'francais.lecture',
+    title: 'Lire entre les lignes',
+    grades: ['CE1', 'CE2'],
+    competence:
+      'Repérer les personnages et qui parle, et comprendre ce que le texte ne dit pas (inférences).',
+    lesson: ENTRE_LES_LIGNES_LESSON,
   },
 ];
