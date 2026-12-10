@@ -6,6 +6,7 @@ import { PAIRS, type HomophonePair } from './lib/homophones';
 import { capitalize, indicatorsOf } from './lib/indicateurs';
 import { A_COLORS, A_LESSON_GROUPS, A_NOTION } from './lib/lettre-a';
 import { E_COLORS, E_NOTION } from './lib/lettre-e';
+import { ETRE_AVOIR_NOTION, FORMS as ETRE_AVOIR_FORMS } from './lib/etre-avoir';
 import { TROUVER_VERBE_NOTION } from './lib/trouver-verbe';
 import { P_LESSON_GROUPS, P_NOTION } from './lib/lettre-p';
 import { ALLER_NOTION } from './lib/premier-groupe';
@@ -558,6 +559,37 @@ const ALLER_LESSON: LessonBlock[] = [
   },
 ];
 
+// Leçon CONJ 4 : le présent de l'indicatif des verbes être et avoir.
+const ETRE_AVOIR_LESSON: LessonBlock[] = [
+  'Les verbes **être** et **avoir** sont des verbes du **3e groupe**. Ils ne se conjuguent pas comme les verbes en -er : j’apprends leur conjugaison **par cœur**.',
+  {
+    kind: 'table',
+    columns: [
+      { title: 'personne', cells: ['je (j’)', 'tu', 'il, elle, on', 'nous', 'vous', 'ils, elles'] },
+      {
+        title: 'être',
+        color: MOMENT_COLOR.present,
+        cells: ETRE_AVOIR_FORMS.être.map((f) => `**${f}**`),
+      },
+      {
+        title: 'avoir',
+        color: MOMENT_COLOR.present,
+        cells: ETRE_AVOIR_FORMS.avoir.map((f) => `**${f}**`),
+      },
+    ],
+  },
+  'Devant **ai**, **je** devient **j’** : **j’ai**.',
+  'Attention à ne pas les confondre :',
+  {
+    kind: 'example',
+    lines: [
+      'tu **es** (être) / tu **as** (avoir)',
+      'il **est** (être) / il **a** (avoir)',
+      'ils **sont** (être) / ils **ont** (avoir)',
+    ],
+  },
+];
+
 // Lire des syllabes et des mots (l'entraînement à la lecture des fiches de dictée).
 const DECODER_LESSON: LessonBlock[] = [
   'Pour lire une syllabe, je regarde **chaque lettre**, de **gauche à droite**, et je les **assemble** :',
@@ -675,6 +707,14 @@ export const notions: Notion[] = [
     grades: ['CE1'],
     competence: 'Conjuguer le verbe aller au présent.',
     lesson: ALLER_LESSON,
+  },
+  {
+    id: ETRE_AVOIR_NOTION,
+    domain: 'francais.conjugaison',
+    title: 'Être et avoir au présent',
+    grades: ['CE1'],
+    competence: 'Conjuguer les verbes être et avoir au présent de l’indicatif.',
+    lesson: ETRE_AVOIR_LESSON,
   },
   {
     id: 'francais.grammaire.phrase',
