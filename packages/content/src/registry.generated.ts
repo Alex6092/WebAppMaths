@@ -13,178 +13,182 @@ import plugin8 from './emc/vie-classe/missions-delegues/plugin';
 import plugin9 from './francais/conjugaison/analyse-verbe/plugin';
 import plugin10 from './francais/conjugaison/change-temps/plugin';
 import plugin11 from './francais/conjugaison/choisis-verbe/plugin';
-import plugin12 from './francais/conjugaison/coche-temps/plugin';
-import plugin13 from './francais/conjugaison/colorie-indicateurs/plugin';
-import plugin14 from './francais/conjugaison/colorie-premier-groupe/plugin';
-import plugin15 from './francais/conjugaison/colorie-verbes/plugin';
-import plugin16 from './francais/conjugaison/complete-indicateur/plugin';
-import plugin17 from './francais/conjugaison/complete-terminaison/plugin';
-import plugin18 from './francais/conjugaison/conjugue-present/plugin';
-import plugin19 from './francais/conjugaison/definition-temps/plugin';
-import plugin20 from './francais/conjugaison/donne-infinitif/plugin';
-import plugin21 from './francais/conjugaison/entoure-indicateur/plugin';
-import plugin22 from './francais/conjugaison/mets-negation/plugin';
-import plugin23 from './francais/conjugaison/nous-ger-cer/plugin';
-import plugin24 from './francais/conjugaison/present-ils-elles/plugin';
-import plugin25 from './francais/conjugaison/radical-terminaison/plugin';
-import plugin26 from './francais/conjugaison/range-indicateurs/plugin';
-import plugin27 from './francais/conjugaison/reecris-temps/plugin';
-import plugin28 from './francais/conjugaison/relie-indicateur/plugin';
-import plugin29 from './francais/conjugaison/souligne-verbe-negation/plugin';
-import plugin30 from './francais/conjugaison/souligne-verbe/plugin';
-import plugin31 from './francais/conjugaison/va-vont/plugin';
-import plugin32 from './francais/conjugaison/vrai-faux-temps/plugin';
-import plugin33 from './francais/grammaire/choisis-determinant/plugin';
-import plugin34 from './francais/grammaire/choisis-point/plugin';
-import plugin35 from './francais/grammaire/colorie-determinants/plugin';
-import plugin36 from './francais/grammaire/colorie-noms/plugin';
-import plugin37 from './francais/grammaire/est-ce-une-phrase/plugin';
-import plugin38 from './francais/grammaire/genre-nombre/plugin';
-import plugin39 from './francais/grammaire/majuscule-nom-propre/plugin';
-import plugin40 from './francais/grammaire/nom-designe/plugin';
-import plugin41 from './francais/grammaire/remets-ordre/plugin';
-import plugin42 from './francais/grammaire/type-phrase/plugin';
-import plugin43 from './francais/lecture/comprendre-texte/plugin';
-import plugin44 from './francais/lecture/documentaire-loup/plugin';
-import plugin45 from './francais/lecture/ecoute-touche-p/plugin';
-import plugin46 from './francais/lecture/ecoute-touche/plugin';
-import plugin47 from './francais/oral/histoires/plugin';
-import plugin48 from './francais/oral/ordre-histoire/plugin';
-import plugin49 from './francais/orthographe/a-a/plugin';
-import plugin50 from './francais/orthographe/accorde/plugin';
-import plugin51 from './francais/orthographe/complete-lettre-a/plugin';
-import plugin52 from './francais/orthographe/complete-lettre-e/plugin';
-import plugin53 from './francais/orthographe/complete-lettre-p/plugin';
-import plugin54 from './francais/orthographe/d-muet/plugin';
-import plugin55 from './francais/orthographe/dictee-4/plugin';
-import plugin56 from './francais/orthographe/dictee-5/plugin';
-import plugin57 from './francais/orthographe/dictee-6/plugin';
-import plugin58 from './francais/orthographe/dictee-7/plugin';
-import plugin59 from './francais/orthographe/dictee-mots/plugin';
-import plugin60 from './francais/orthographe/dictee-phrases/plugin';
-import plugin61 from './francais/orthographe/ecris-pluriel/plugin';
-import plugin62 from './francais/orthographe/et-est/plugin';
-import plugin63 from './francais/orthographe/lettre-a-colorie/plugin';
-import plugin64 from './francais/orthographe/lettre-d-classe/plugin';
-import plugin65 from './francais/orthographe/lettre-e-colorie/plugin';
-import plugin66 from './francais/orthographe/lettre-p-classe/plugin';
-import plugin67 from './francais/orthographe/lettre-p-colorie/plugin';
-import plugin68 from './francais/orthographe/lettre-p-devinettes/plugin';
-import plugin69 from './francais/orthographe/lettre-p-entends/plugin';
-import plugin70 from './francais/orthographe/lettre-t-classe/plugin';
-import plugin71 from './francais/orthographe/lettre-t-colorie/plugin';
-import plugin72 from './francais/orthographe/on-ont/plugin';
-import plugin73 from './francais/orthographe/pluriel-groupe/plugin';
-import plugin74 from './francais/orthographe/singulier-pluriel/plugin';
-import plugin75 from './francais/orthographe/son-sont/plugin';
-import plugin76 from './francais/orthographe/t-muet/plugin';
-import plugin77 from './francais/orthographe/t-ou-d/plugin';
-import plugin78 from './francais/vocabulaire/avant-apres/plugin';
-import plugin79 from './francais/vocabulaire/classe-familles/plugin';
-import plugin80 from './francais/vocabulaire/coche-radical/plugin';
-import plugin81 from './francais/vocabulaire/contraire-prefixe/plugin';
-import plugin82 from './francais/vocabulaire/deux-familles/plugin';
-import plugin83 from './francais/vocabulaire/ecris-radical/plugin';
-import plugin84 from './francais/vocabulaire/evite-repetition/plugin';
-import plugin85 from './francais/vocabulaire/intrus-famille/plugin';
-import plugin86 from './francais/vocabulaire/meme-famille/plugin';
-import plugin87 from './francais/vocabulaire/range-alphabetique/plugin';
-import plugin88 from './francais/vocabulaire/relie-contraires/plugin';
-import plugin89 from './francais/vocabulaire/relie-familles/plugin';
-import plugin90 from './francais/vocabulaire/relie-synonymes/plugin';
-import plugin91 from './francais/vocabulaire/synonymes-nature/plugin';
-import plugin92 from './francais/vocabulaire/trouve-contraire/plugin';
-import plugin93 from './francais/vocabulaire/trouve-synonyme/plugin';
-import plugin94 from './maths/calcul/addition-posee/plugin';
-import plugin95 from './maths/calcul/calcul-mental/plugin';
-import plugin96 from './maths/calcul/complete-maison-12-13/plugin';
-import plugin97 from './maths/calcul/complete-maison/plugin';
-import plugin98 from './maths/calcul/range-maisons-12-13/plugin';
-import plugin99 from './maths/calcul/range-maisons/plugin';
-import plugin100 from './maths/calcul/relie-maisons-12-13/plugin';
-import plugin101 from './maths/calcul/relie-maisons/plugin';
-import plugin102 from './maths/calcul/soustraction-posee/plugin';
-import plugin103 from './maths/calcul/tables/plugin';
-import plugin104 from './maths/geometrie/alignes-oui-non/plugin';
-import plugin105 from './maths/geometrie/entoure-milieu/plugin';
-import plugin106 from './maths/geometrie/entoure-segments/plugin';
-import plugin107 from './maths/geometrie/longueurs-milieu/plugin';
-import plugin108 from './maths/geometrie/milieu-oui-non/plugin';
-import plugin109 from './maths/geometrie/nomme-segment/plugin';
-import plugin110 from './maths/geometrie/place-alignes/plugin';
-import plugin111 from './maths/geometrie/place-milieu/plugin';
-import plugin112 from './maths/geometrie/relie-alignes/plugin';
-import plugin113 from './maths/geometrie/trace-alignes/plugin';
-import plugin114 from './maths/geometrie/trace-segment-milieu/plugin';
-import plugin115 from './maths/geometrie/vocabulaire-segment/plugin';
-import plugin116 from './maths/mesures/compare-longueurs/plugin';
-import plugin117 from './maths/mesures/compte-argent/plugin';
-import plugin118 from './maths/mesures/convertis-longueur/plugin';
-import plugin119 from './maths/mesures/dans-combien/plugin';
-import plugin120 from './maths/mesures/heure-en-mots/plugin';
-import plugin121 from './maths/mesures/lis-heure/plugin';
-import plugin122 from './maths/mesures/mesure-segment/plugin';
-import plugin123 from './maths/mesures/moins-de-pieces/plugin';
-import plugin124 from './maths/mesures/paie/plugin';
-import plugin125 from './maths/mesures/quelle-horloge/plugin';
-import plugin126 from './maths/mesures/qui-a-le-plus/plugin';
-import plugin127 from './maths/mesures/regle-horloge/plugin';
-import plugin128 from './maths/mesures/rendre-monnaie/plugin';
-import plugin129 from './maths/mesures/unites-duree/plugin';
-import plugin130 from './maths/nombres/comparer-signe/plugin';
-import plugin131 from './maths/nombres/decomposer/plugin';
-import plugin132 from './maths/nombres/ecrire-chiffres/plugin';
-import plugin133 from './maths/nombres/ecrire-lettres/plugin';
-import plugin134 from './maths/nombres/encadrer/plugin';
-import plugin135 from './maths/nombres/lire-nombre/plugin';
-import plugin136 from './maths/nombres/ranger/plugin';
-import plugin137 from './maths/problemes/enonce-question/plugin';
-import plugin138 from './maths/problemes/mot-qui-regroupe/plugin';
-import plugin139 from './maths/problemes/parmi-les/plugin';
-import plugin140 from './maths/problemes/phrase-reponse/plugin';
-import plugin141 from './maths/problemes/quelle-operation/plugin';
-import plugin142 from './maths/problemes/relie-enonce/plugin';
-import plugin143 from './maths/problemes/resous-probleme/plugin';
-import plugin144 from './musique/ecoute/grave-aigu/plugin';
-import plugin145 from './musique/ecoute/monte-descend/plugin';
-import plugin146 from './musique/ecoute/quelle-portee/plugin';
-import plugin147 from './musique/instruments/piano-nom/plugin';
-import plugin148 from './musique/instruments/piano-touche/plugin';
-import plugin149 from './musique/instruments/violon/plugin';
-import plugin150 from './musique/lecture/cle-de-fa/plugin';
-import plugin151 from './musique/lecture/cle-de-sol/plugin';
-import plugin152 from './musique/lecture/deux-cles/plugin';
-import plugin153 from './musique/lecture/place-note/plugin';
-import plugin154 from './musique/lecture/reperer/plugin';
-import plugin155 from './musique/rythme/combien-de-temps/plugin';
-import plugin156 from './musique/rythme/complete-mesure/plugin';
-import plugin157 from './musique/rythme/figures/plugin';
-import plugin158 from './qlm/matiere/change-etat/plugin';
-import plugin159 from './qlm/matiere/solide-liquide/plugin';
-import plugin160 from './qlm/temps/compte-calendrier/plugin';
-import plugin161 from './qlm/temps/jour-calendrier/plugin';
-import plugin162 from './qlm/temps/quel-jour/plugin';
-import plugin163 from './qlm/temps/quel-mois/plugin';
-import plugin164 from './qlm/temps/range-jours/plugin';
-import plugin165 from './qlm/temps/range-mois/plugin';
-import plugin166 from './qlm/temps/range-moments/plugin';
-import plugin167 from './qlm/temps/range-saisons/plugin';
-import plugin168 from './qlm/temps/saison-du-mois/plugin';
-import plugin169 from './qlm/vivant/aliments-transformes/plugin';
-import plugin170 from './qlm/vivant/associe-role-aliment/plugin';
-import plugin171 from './qlm/vivant/besoins-plante/plugin';
-import plugin172 from './qlm/vivant/classe-animaux/plugin';
-import plugin173 from './qlm/vivant/classe-familles-aliments/plugin';
-import plugin174 from './qlm/vivant/cycle-vie/plugin';
-import plugin175 from './qlm/vivant/famille-aliment/plugin';
-import plugin176 from './qlm/vivant/lis-tableau-nutriments/plugin';
-import plugin177 from './qlm/vivant/origine-aliments/plugin';
-import plugin178 from './qlm/vivant/parties-plante/plugin';
-import plugin179 from './qlm/vivant/petit-animal/plugin';
-import plugin180 from './qlm/vivant/provenance-aliments/plugin';
-import plugin181 from './qlm/vivant/quel-sens/plugin';
-import plugin182 from './qlm/vivant/relie-sens/plugin';
-import plugin183 from './qlm/vivant/vivant-ou-pas/plugin';
+import plugin12 from './francais/conjugaison/classe-etre-avoir/plugin';
+import plugin13 from './francais/conjugaison/coche-temps/plugin';
+import plugin14 from './francais/conjugaison/colorie-indicateurs/plugin';
+import plugin15 from './francais/conjugaison/colorie-premier-groupe/plugin';
+import plugin16 from './francais/conjugaison/colorie-verbes/plugin';
+import plugin17 from './francais/conjugaison/complete-indicateur/plugin';
+import plugin18 from './francais/conjugaison/complete-terminaison/plugin';
+import plugin19 from './francais/conjugaison/conjugue-present/plugin';
+import plugin20 from './francais/conjugaison/definition-temps/plugin';
+import plugin21 from './francais/conjugaison/donne-infinitif/plugin';
+import plugin22 from './francais/conjugaison/entoure-indicateur/plugin';
+import plugin23 from './francais/conjugaison/etre-avoir-present/plugin';
+import plugin24 from './francais/conjugaison/mets-negation/plugin';
+import plugin25 from './francais/conjugaison/nous-ger-cer/plugin';
+import plugin26 from './francais/conjugaison/present-ils-elles/plugin';
+import plugin27 from './francais/conjugaison/radical-terminaison/plugin';
+import plugin28 from './francais/conjugaison/range-indicateurs/plugin';
+import plugin29 from './francais/conjugaison/reecris-temps/plugin';
+import plugin30 from './francais/conjugaison/relie-etre-avoir/plugin';
+import plugin31 from './francais/conjugaison/relie-indicateur/plugin';
+import plugin32 from './francais/conjugaison/souligne-verbe-negation/plugin';
+import plugin33 from './francais/conjugaison/souligne-verbe/plugin';
+import plugin34 from './francais/conjugaison/va-vont/plugin';
+import plugin35 from './francais/conjugaison/vrai-faux-temps/plugin';
+import plugin36 from './francais/grammaire/choisis-determinant/plugin';
+import plugin37 from './francais/grammaire/choisis-point/plugin';
+import plugin38 from './francais/grammaire/colorie-determinants/plugin';
+import plugin39 from './francais/grammaire/colorie-noms/plugin';
+import plugin40 from './francais/grammaire/est-ce-une-phrase/plugin';
+import plugin41 from './francais/grammaire/genre-nombre/plugin';
+import plugin42 from './francais/grammaire/majuscule-nom-propre/plugin';
+import plugin43 from './francais/grammaire/nom-designe/plugin';
+import plugin44 from './francais/grammaire/remets-ordre/plugin';
+import plugin45 from './francais/grammaire/type-phrase/plugin';
+import plugin46 from './francais/lecture/comprendre-texte/plugin';
+import plugin47 from './francais/lecture/documentaire-loup/plugin';
+import plugin48 from './francais/lecture/ecoute-touche-p/plugin';
+import plugin49 from './francais/lecture/ecoute-touche/plugin';
+import plugin50 from './francais/lecture/entre-les-lignes/plugin';
+import plugin51 from './francais/oral/histoires/plugin';
+import plugin52 from './francais/oral/ordre-histoire/plugin';
+import plugin53 from './francais/orthographe/a-a/plugin';
+import plugin54 from './francais/orthographe/accorde/plugin';
+import plugin55 from './francais/orthographe/complete-lettre-a/plugin';
+import plugin56 from './francais/orthographe/complete-lettre-e/plugin';
+import plugin57 from './francais/orthographe/complete-lettre-p/plugin';
+import plugin58 from './francais/orthographe/d-muet/plugin';
+import plugin59 from './francais/orthographe/dictee-4/plugin';
+import plugin60 from './francais/orthographe/dictee-5/plugin';
+import plugin61 from './francais/orthographe/dictee-6/plugin';
+import plugin62 from './francais/orthographe/dictee-7/plugin';
+import plugin63 from './francais/orthographe/dictee-mots/plugin';
+import plugin64 from './francais/orthographe/dictee-phrases/plugin';
+import plugin65 from './francais/orthographe/ecris-pluriel/plugin';
+import plugin66 from './francais/orthographe/et-est/plugin';
+import plugin67 from './francais/orthographe/lettre-a-colorie/plugin';
+import plugin68 from './francais/orthographe/lettre-d-classe/plugin';
+import plugin69 from './francais/orthographe/lettre-e-colorie/plugin';
+import plugin70 from './francais/orthographe/lettre-p-classe/plugin';
+import plugin71 from './francais/orthographe/lettre-p-colorie/plugin';
+import plugin72 from './francais/orthographe/lettre-p-devinettes/plugin';
+import plugin73 from './francais/orthographe/lettre-p-entends/plugin';
+import plugin74 from './francais/orthographe/lettre-t-classe/plugin';
+import plugin75 from './francais/orthographe/lettre-t-colorie/plugin';
+import plugin76 from './francais/orthographe/on-ont/plugin';
+import plugin77 from './francais/orthographe/pluriel-groupe/plugin';
+import plugin78 from './francais/orthographe/singulier-pluriel/plugin';
+import plugin79 from './francais/orthographe/son-sont/plugin';
+import plugin80 from './francais/orthographe/t-muet/plugin';
+import plugin81 from './francais/orthographe/t-ou-d/plugin';
+import plugin82 from './francais/vocabulaire/avant-apres/plugin';
+import plugin83 from './francais/vocabulaire/classe-familles/plugin';
+import plugin84 from './francais/vocabulaire/coche-radical/plugin';
+import plugin85 from './francais/vocabulaire/contraire-prefixe/plugin';
+import plugin86 from './francais/vocabulaire/deux-familles/plugin';
+import plugin87 from './francais/vocabulaire/ecris-radical/plugin';
+import plugin88 from './francais/vocabulaire/evite-repetition/plugin';
+import plugin89 from './francais/vocabulaire/intrus-famille/plugin';
+import plugin90 from './francais/vocabulaire/meme-famille/plugin';
+import plugin91 from './francais/vocabulaire/range-alphabetique/plugin';
+import plugin92 from './francais/vocabulaire/relie-contraires/plugin';
+import plugin93 from './francais/vocabulaire/relie-familles/plugin';
+import plugin94 from './francais/vocabulaire/relie-synonymes/plugin';
+import plugin95 from './francais/vocabulaire/synonymes-nature/plugin';
+import plugin96 from './francais/vocabulaire/trouve-contraire/plugin';
+import plugin97 from './francais/vocabulaire/trouve-synonyme/plugin';
+import plugin98 from './maths/calcul/addition-posee/plugin';
+import plugin99 from './maths/calcul/calcul-mental/plugin';
+import plugin100 from './maths/calcul/complete-maison-12-13/plugin';
+import plugin101 from './maths/calcul/complete-maison/plugin';
+import plugin102 from './maths/calcul/range-maisons-12-13/plugin';
+import plugin103 from './maths/calcul/range-maisons/plugin';
+import plugin104 from './maths/calcul/relie-maisons-12-13/plugin';
+import plugin105 from './maths/calcul/relie-maisons/plugin';
+import plugin106 from './maths/calcul/soustraction-posee/plugin';
+import plugin107 from './maths/calcul/tables/plugin';
+import plugin108 from './maths/geometrie/alignes-oui-non/plugin';
+import plugin109 from './maths/geometrie/entoure-milieu/plugin';
+import plugin110 from './maths/geometrie/entoure-segments/plugin';
+import plugin111 from './maths/geometrie/longueurs-milieu/plugin';
+import plugin112 from './maths/geometrie/milieu-oui-non/plugin';
+import plugin113 from './maths/geometrie/nomme-segment/plugin';
+import plugin114 from './maths/geometrie/place-alignes/plugin';
+import plugin115 from './maths/geometrie/place-milieu/plugin';
+import plugin116 from './maths/geometrie/relie-alignes/plugin';
+import plugin117 from './maths/geometrie/trace-alignes/plugin';
+import plugin118 from './maths/geometrie/trace-segment-milieu/plugin';
+import plugin119 from './maths/geometrie/vocabulaire-segment/plugin';
+import plugin120 from './maths/mesures/compare-longueurs/plugin';
+import plugin121 from './maths/mesures/compte-argent/plugin';
+import plugin122 from './maths/mesures/convertis-longueur/plugin';
+import plugin123 from './maths/mesures/dans-combien/plugin';
+import plugin124 from './maths/mesures/heure-en-mots/plugin';
+import plugin125 from './maths/mesures/lis-heure/plugin';
+import plugin126 from './maths/mesures/mesure-segment/plugin';
+import plugin127 from './maths/mesures/moins-de-pieces/plugin';
+import plugin128 from './maths/mesures/paie/plugin';
+import plugin129 from './maths/mesures/quelle-horloge/plugin';
+import plugin130 from './maths/mesures/qui-a-le-plus/plugin';
+import plugin131 from './maths/mesures/regle-horloge/plugin';
+import plugin132 from './maths/mesures/rendre-monnaie/plugin';
+import plugin133 from './maths/mesures/unites-duree/plugin';
+import plugin134 from './maths/nombres/comparer-signe/plugin';
+import plugin135 from './maths/nombres/decomposer/plugin';
+import plugin136 from './maths/nombres/ecrire-chiffres/plugin';
+import plugin137 from './maths/nombres/ecrire-lettres/plugin';
+import plugin138 from './maths/nombres/encadrer/plugin';
+import plugin139 from './maths/nombres/lire-nombre/plugin';
+import plugin140 from './maths/nombres/ranger/plugin';
+import plugin141 from './maths/problemes/enonce-question/plugin';
+import plugin142 from './maths/problemes/mot-qui-regroupe/plugin';
+import plugin143 from './maths/problemes/parmi-les/plugin';
+import plugin144 from './maths/problemes/phrase-reponse/plugin';
+import plugin145 from './maths/problemes/quelle-operation/plugin';
+import plugin146 from './maths/problemes/relie-enonce/plugin';
+import plugin147 from './maths/problemes/resous-probleme/plugin';
+import plugin148 from './musique/ecoute/grave-aigu/plugin';
+import plugin149 from './musique/ecoute/monte-descend/plugin';
+import plugin150 from './musique/ecoute/quelle-portee/plugin';
+import plugin151 from './musique/instruments/piano-nom/plugin';
+import plugin152 from './musique/instruments/piano-touche/plugin';
+import plugin153 from './musique/instruments/violon/plugin';
+import plugin154 from './musique/lecture/cle-de-fa/plugin';
+import plugin155 from './musique/lecture/cle-de-sol/plugin';
+import plugin156 from './musique/lecture/deux-cles/plugin';
+import plugin157 from './musique/lecture/place-note/plugin';
+import plugin158 from './musique/lecture/reperer/plugin';
+import plugin159 from './musique/rythme/combien-de-temps/plugin';
+import plugin160 from './musique/rythme/complete-mesure/plugin';
+import plugin161 from './musique/rythme/figures/plugin';
+import plugin162 from './qlm/matiere/change-etat/plugin';
+import plugin163 from './qlm/matiere/solide-liquide/plugin';
+import plugin164 from './qlm/temps/compte-calendrier/plugin';
+import plugin165 from './qlm/temps/jour-calendrier/plugin';
+import plugin166 from './qlm/temps/quel-jour/plugin';
+import plugin167 from './qlm/temps/quel-mois/plugin';
+import plugin168 from './qlm/temps/range-jours/plugin';
+import plugin169 from './qlm/temps/range-mois/plugin';
+import plugin170 from './qlm/temps/range-moments/plugin';
+import plugin171 from './qlm/temps/range-saisons/plugin';
+import plugin172 from './qlm/temps/saison-du-mois/plugin';
+import plugin173 from './qlm/vivant/aliments-transformes/plugin';
+import plugin174 from './qlm/vivant/associe-role-aliment/plugin';
+import plugin175 from './qlm/vivant/besoins-plante/plugin';
+import plugin176 from './qlm/vivant/classe-animaux/plugin';
+import plugin177 from './qlm/vivant/classe-familles-aliments/plugin';
+import plugin178 from './qlm/vivant/cycle-vie/plugin';
+import plugin179 from './qlm/vivant/famille-aliment/plugin';
+import plugin180 from './qlm/vivant/lis-tableau-nutriments/plugin';
+import plugin181 from './qlm/vivant/origine-aliments/plugin';
+import plugin182 from './qlm/vivant/parties-plante/plugin';
+import plugin183 from './qlm/vivant/petit-animal/plugin';
+import plugin184 from './qlm/vivant/provenance-aliments/plugin';
+import plugin185 from './qlm/vivant/quel-sens/plugin';
+import plugin186 from './qlm/vivant/relie-sens/plugin';
+import plugin187 from './qlm/vivant/vivant-ou-pas/plugin';
 import * as domains0 from './anglais/domains';
 import * as domains1 from './emc/domains';
 import * as domains2 from './francais/domains';
@@ -377,6 +381,10 @@ export const plugins: AnyPlugin[] = [
   plugin181,
   plugin182,
   plugin183,
+  plugin184,
+  plugin185,
+  plugin186,
+  plugin187,
 ];
 
 /** Identifiant attendu de chaque plugin, déduit de son dossier. */
@@ -393,6 +401,7 @@ export const pluginPathIds: string[] = [
   'francais.conjugaison.analyse-verbe',
   'francais.conjugaison.change-temps',
   'francais.conjugaison.choisis-verbe',
+  'francais.conjugaison.classe-etre-avoir',
   'francais.conjugaison.coche-temps',
   'francais.conjugaison.colorie-indicateurs',
   'francais.conjugaison.colorie-premier-groupe',
@@ -403,12 +412,14 @@ export const pluginPathIds: string[] = [
   'francais.conjugaison.definition-temps',
   'francais.conjugaison.donne-infinitif',
   'francais.conjugaison.entoure-indicateur',
+  'francais.conjugaison.etre-avoir-present',
   'francais.conjugaison.mets-negation',
   'francais.conjugaison.nous-ger-cer',
   'francais.conjugaison.present-ils-elles',
   'francais.conjugaison.radical-terminaison',
   'francais.conjugaison.range-indicateurs',
   'francais.conjugaison.reecris-temps',
+  'francais.conjugaison.relie-etre-avoir',
   'francais.conjugaison.relie-indicateur',
   'francais.conjugaison.souligne-verbe-negation',
   'francais.conjugaison.souligne-verbe',
@@ -428,6 +439,7 @@ export const pluginPathIds: string[] = [
   'francais.lecture.documentaire-loup',
   'francais.lecture.ecoute-touche-p',
   'francais.lecture.ecoute-touche',
+  'francais.lecture.entre-les-lignes',
   'francais.oral.histoires',
   'francais.oral.ordre-histoire',
   'francais.orthographe.a-a',
