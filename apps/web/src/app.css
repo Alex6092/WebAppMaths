@@ -26,6 +26,11 @@
   -webkit-text-size-adjust: 100%;
 }
 
+/* Safari, iPhone et iPad ne dessinent pas la police embarquée (COLR v1) : les emoji d'Apple. */
+:root.system-emoji {
+  font-family: 'Andika', 'Apple Color Emoji', 'Comic Sans MS', system-ui, sans-serif;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
