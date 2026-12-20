@@ -8,6 +8,7 @@ import { A_COLORS, A_LESSON_GROUPS, A_NOTION } from './lib/lettre-a';
 import { E_COLORS, E_NOTION } from './lib/lettre-e';
 import { ENTRE_LES_LIGNES_NOTION } from './lib/entre-les-lignes';
 import { QUESTION_TEXT_NOTION } from './lib/petits-textes';
+import { QUESTION_STORY_NOTION, WHY_NOTION } from './lib/textes-questions';
 import { Q, QUESTION_SENTENCE_NOTION, QUESTION_WORDS_NOTION, QWORDS } from './lib/questions';
 import { ETRE_AVOIR_NOTION, FORMS as ETRE_AVOIR_FORMS } from './lib/etre-avoir';
 import { TROUVER_VERBE_NOTION } from './lib/trouver-verbe';
@@ -677,6 +678,44 @@ const QUESTIONS_TEXTE_LESSON: LessonBlock[] = [
   },
 ];
 
+// Comprendre les questions, étape 4 : des questions avec d'autres mots, des réponses à deviner.
+const QUESTIONS_HISTOIRE_LESSON: LessonBlock[] = [
+  'Les questions n’utilisent pas toujours **les mêmes mots** que le texte. Je cherche la phrase qui **veut dire la même chose**.',
+  {
+    kind: 'example',
+    lines: [
+      '*Biscuit **dévore** sa gamelle en deux minutes.*',
+      'Comment Biscuit **mange**-t-il ? → **très vite** (dévorer = manger très vite)',
+    ],
+  },
+  'Parfois, la réponse **n’est pas écrite** dans le texte. Je cherche des **indices** et je réfléchis.',
+  {
+    kind: 'example',
+    lines: ['*Tom a le ventre qui gargouille.*', 'Pourquoi ? → **parce qu’il a faim**'],
+  },
+];
+
+// Répondre à « pourquoi ? » : les petits mots qui montrent la raison.
+const POURQUOI_LESSON: LessonBlock[] = [
+  'Pour répondre à 💡 **Pourquoi ?**, je cherche une **raison**. Je commence souvent ma réponse par **parce que**.',
+  'Des petits mots m’aident à trouver la raison :',
+  {
+    kind: 'list',
+    items: [
+      'Après **parce que**, **car**, **comme**, **à cause de**, **grâce à** → voici la **raison**.',
+      'Avec **alors**, **donc**, **c’est pourquoi** → la raison est **AVANT** ! Après, c’est ce qui arrive ensuite.',
+    ],
+  },
+  {
+    kind: 'example',
+    lines: [
+      '*Tom prend son parapluie **parce qu’il pleut**.*',
+      '*Comme il neige, l’école est fermée.* → l’école est fermée **parce qu’il neige**',
+      '*Il fait très froid, **alors** Zoé met son bonnet.* → Pourquoi Zoé met-elle son bonnet ? → **parce qu’il fait très froid**',
+    ],
+  },
+];
+
 // Lire des syllabes et des mots (l'entraînement à la lecture des fiches de dictée).
 const DECODER_LESSON: LessonBlock[] = [
   'Pour lire une syllabe, je regarde **chaque lettre**, de **gauche à droite**, et je les **assemble** :',
@@ -1004,6 +1043,23 @@ export const notions: Notion[] = [
     competence:
       'Retrouver la phrase qui répond à une question, et savoir qui remplacent il, elle, ils.',
     lesson: QUESTIONS_TEXTE_LESSON,
+  },
+  {
+    id: WHY_NOTION,
+    domain: 'francais.lecture',
+    title: 'Répondre à « pourquoi ? »',
+    grades: ['CE1'],
+    competence: 'Trouver la raison grâce aux mots parce que, car, comme, alors, donc.',
+    lesson: POURQUOI_LESSON,
+  },
+  {
+    id: QUESTION_STORY_NOTION,
+    domain: 'francais.lecture',
+    title: 'Répondre aux questions sur un texte',
+    grades: ['CE1'],
+    competence:
+      'Répondre à des questions posées avec d’autres mots que le texte, ou dont la réponse se devine.',
+    lesson: QUESTIONS_HISTOIRE_LESSON,
   },
   {
     id: 'francais.lecture.comprendre-texte',
