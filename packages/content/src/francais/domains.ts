@@ -7,6 +7,7 @@ import { capitalize, indicatorsOf } from './lib/indicateurs';
 import { A_COLORS, A_LESSON_GROUPS, A_NOTION } from './lib/lettre-a';
 import { E_COLORS, E_NOTION } from './lib/lettre-e';
 import { ENTRE_LES_LIGNES_NOTION } from './lib/entre-les-lignes';
+import { QUESTION_TEXT_NOTION } from './lib/petits-textes';
 import { Q, QUESTION_SENTENCE_NOTION, QUESTION_WORDS_NOTION, QWORDS } from './lib/questions';
 import { ETRE_AVOIR_NOTION, FORMS as ETRE_AVOIR_FORMS } from './lib/etre-avoir';
 import { TROUVER_VERBE_NOTION } from './lib/trouver-verbe';
@@ -655,6 +656,27 @@ const QUESTIONS_LESSON: LessonBlock[] = [
   },
 ];
 
+// Comprendre les questions, étape 3 : sur un petit texte, retrouver la phrase et les pronoms.
+const QUESTIONS_TEXTE_LESSON: LessonBlock[] = [
+  'Dans un texte, la réponse n’est pas toujours dans la première phrase. Je cherche **la phrase qui parle de la question**, puis le morceau qui répond.',
+  'Les petits mots **il**, **elle**, **ils**, **elles** (et aussi **lui**, **le**) **remplacent** un personnage déjà nommé. Pour savoir **qui c’est**, je regarde **la phrase d’avant**.',
+  {
+    kind: 'example',
+    lines: [
+      '1. Ce matin, **Léo** arrive à la plage avec sa sœur **Lina**.',
+      '2. **Il** construit un château de sable. → **il**, c’est Léo.',
+      '3. **Elle** ramasse des coquillages. → **elle**, c’est Lina.',
+    ],
+  },
+  {
+    kind: 'example',
+    lines: [
+      '📦 **Que** construit Léo ? → je cherche une chose.',
+      'La phrase 2 dit « il » : c’est Léo ! → **un château de sable**',
+    ],
+  },
+];
+
 // Lire des syllabes et des mots (l'entraînement à la lecture des fiches de dictée).
 const DECODER_LESSON: LessonBlock[] = [
   'Pour lire une syllabe, je regarde **chaque lettre**, de **gauche à droite**, et je les **assemble** :',
@@ -973,6 +995,15 @@ export const notions: Notion[] = [
     grades: ['CE1'],
     competence: 'Trouver dans une phrase le morceau qui répond à une question.',
     lesson: QUESTIONS_LESSON,
+  },
+  {
+    id: QUESTION_TEXT_NOTION,
+    domain: 'francais.lecture',
+    title: 'Répondre à une question sur un petit texte',
+    grades: ['CE1'],
+    competence:
+      'Retrouver la phrase qui répond à une question, et savoir qui remplacent il, elle, ils.',
+    lesson: QUESTIONS_TEXTE_LESSON,
   },
   {
     id: 'francais.lecture.comprendre-texte',
