@@ -7,6 +7,7 @@ import { capitalize, indicatorsOf } from './lib/indicateurs';
 import { A_COLORS, A_LESSON_GROUPS, A_NOTION } from './lib/lettre-a';
 import { E_COLORS, E_NOTION } from './lib/lettre-e';
 import { ENTRE_LES_LIGNES_NOTION } from './lib/entre-les-lignes';
+import { Q, QUESTION_SENTENCE_NOTION, QUESTION_WORDS_NOTION, QWORDS } from './lib/questions';
 import { ETRE_AVOIR_NOTION, FORMS as ETRE_AVOIR_FORMS } from './lib/etre-avoir';
 import { TROUVER_VERBE_NOTION } from './lib/trouver-verbe';
 import { P_LESSON_GROUPS, P_NOTION } from './lib/lettre-p';
@@ -612,6 +613,48 @@ const ENTRE_LES_LIGNES_LESSON: LessonBlock[] = [
   },
 ];
 
+// Comprendre les questions : les mots-questions, puis une méthode pour répondre.
+const QUESTIONS_LESSON: LessonBlock[] = [
+  'Chaque **mot-question** cherche une **sorte de réponse**. Si je sais ce que je cherche, je trouve plus facilement la réponse !',
+  {
+    kind: 'table',
+    columns: [
+      { title: 'la question', cells: QWORDS.map((w) => `${Q[w].icon} **${Q[w].label}**`) },
+      { title: 'je cherche…', cells: QWORDS.map((w) => Q[w].seek) },
+      {
+        title: 'par exemple',
+        cells: [
+          'Léo, le chat',
+          'une pomme',
+          'dans la cuisine',
+          'hier soir',
+          'à vélo, lentement',
+          'parce qu’il a faim',
+          'trois',
+        ],
+      },
+    ],
+  },
+  'Pour répondre à une question, je fais **4 gestes** :',
+  {
+    kind: 'list',
+    items: [
+      '1. Je lis la question et je **repère le mot-question**.',
+      '2. Je me demande **ce que je cherche** : une personne ? un lieu ? un moment ?',
+      '3. Je **retrouve la phrase** du texte qui en parle.',
+      '4. Je **réponds** avec le morceau de la phrase qui convient.',
+    ],
+  },
+  {
+    kind: 'example',
+    lines: [
+      '*Hier soir, Léo a mangé une pomme dans la cuisine.*',
+      '📍 **Où** Léo a-t-il mangé une pomme ? → je cherche un lieu → **dans la cuisine**',
+      '⏰ **Quand** Léo a-t-il mangé une pomme ? → je cherche un moment → **hier soir**',
+    ],
+  },
+];
+
 // Lire des syllabes et des mots (l'entraînement à la lecture des fiches de dictée).
 const DECODER_LESSON: LessonBlock[] = [
   'Pour lire une syllabe, je regarde **chaque lettre**, de **gauche à droite**, et je les **assemble** :',
@@ -913,6 +956,23 @@ export const notions: Notion[] = [
     grades: ['CP', 'CE1'],
     competence: 'Déchiffrer des syllabes et des mots.',
     lesson: DECODER_LESSON,
+  },
+  {
+    id: QUESTION_WORDS_NOTION,
+    domain: 'francais.lecture',
+    title: 'Les mots-questions',
+    grades: ['CE1'],
+    competence:
+      'Savoir ce que cherche chaque mot-question : qui, quoi, où, quand, comment, pourquoi, combien.',
+    lesson: QUESTIONS_LESSON,
+  },
+  {
+    id: QUESTION_SENTENCE_NOTION,
+    domain: 'francais.lecture',
+    title: 'Répondre à une question sur une phrase',
+    grades: ['CE1'],
+    competence: 'Trouver dans une phrase le morceau qui répond à une question.',
+    lesson: QUESTIONS_LESSON,
   },
   {
     id: 'francais.lecture.comprendre-texte',
