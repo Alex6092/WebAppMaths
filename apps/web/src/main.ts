@@ -7,5 +7,8 @@ import './emoji/emoji.css';
 import { mount } from 'svelte';
 import './app.css';
 import App from './App.svelte';
+import { chooseEmojiFont } from './lib/emoji';
 
+// Sur iPhone, iPad et Safari, les emoji d'Apple (la police embarquée y est mal dessinée).
+chooseEmojiFont();
 mount(App, { target: document.getElementById('app')! });
